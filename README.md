@@ -1,4 +1,4 @@
-# Subdomain Takeover Monitor
+# Auto-Subdomain-Takeovers
 
 A continuous monitoring bot that scans your domains for dangling subdomains
 (CNAMEs pointing at cloud services or SaaS platforms that were never
