@@ -1,5 +1,7 @@
 # Auto-Subdomain-Takeovers
 
+JUST CLONE THIS REPOSITORY TO YOUR VPS, AND READ THE GUIDE TO USE (README.md)
+
 A continuous monitoring bot that scans your domains for dangling subdomains
 (CNAMEs pointing at cloud services or SaaS platforms that were never
 claimed), confirms each candidate with real evidence instead of guessing,
