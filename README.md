@@ -65,8 +65,7 @@ chasing every CNAME that merely looks interesting.
 ## Installation
 
 ```bash
-unzip subdomain-monitor.zip
-cd subdomain-monitor
+unzip Auto-Subdomain-Takeovers.zip
 chmod +x setup.sh
 ./setup.sh
 ```
