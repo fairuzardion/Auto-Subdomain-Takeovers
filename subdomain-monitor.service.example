@@ -1,0 +1,17 @@
+[Unit]
+Description=Subdomain Takeover Monitoring Bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+# change the path below to wherever you put the subdomain-monitor folder
+WorkingDirectory=/path/to/subdomain-monitor
+ExecStart=/bin/bash /path/to/subdomain-monitor/run.sh
+Restart=always
+RestartSec=10
+# change to the user that should run the bot
+User=youruser
+
+[Install]
+WantedBy=multi-user.target

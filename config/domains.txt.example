@@ -1,0 +1,7 @@
+# List root domains that are inside your authorized scope
+# (an official bug bounty program, or assets you own/have written permission for).
+# One domain per line. Lines starting with # are ignored.
+#
+# Example:
+# example.com
+# another-target.com
