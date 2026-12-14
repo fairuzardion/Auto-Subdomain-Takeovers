@@ -8,7 +8,7 @@ on:
     branches:
       - main
     paths:
-      - "Auto-Subdomain-Takeovers/scripts/fingerprints.json"
+      - "scripts/fingerprints.json"
 
 permissions:
   contents: write
@@ -30,24 +30,24 @@ jobs:
 
       - name: Validate fingerprints.json and refresh README stats
         id: refresh
-        run: python3 Auto-Subdomain-Takeovers/scripts/maintenance.py
+        run: python3 scripts/maintenance.py
 
       - name: Compile-check all Python scripts
-        run: python3 -m py_compile Auto-Subdomain-Takeovers/scripts/*.py
+        run: python3 -m py_compile scripts/*.py
 
       - name: Install shellcheck
         run: sudo apt-get update -qq && sudo apt-get install -y shellcheck
 
       - name: Lint shell scripts
         id: shellcheck
-        run: shellcheck Auto-Subdomain-Takeovers/*.sh
+        run: shellcheck *.sh
 
       - name: Commit changes if any
         if: success() && github.event_name != 'push'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add Auto-Subdomain-Takeovers/scripts/fingerprints.json Auto-Subdomain-Takeovers/README.md
+          git add scripts/fingerprints.json README.md
           if ! git diff --staged --quiet; then
             git commit -m "chore: daily fingerprint validation + stats refresh"
             git push
