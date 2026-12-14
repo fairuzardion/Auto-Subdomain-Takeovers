@@ -9,8 +9,6 @@ on:
       - main
     paths:
       - "Auto-Subdomain-Takeovers/scripts/fingerprints.json"
-    paths-ignore:
-      - "Auto-Subdomain-Takeovers/README.md"
 
 permissions:
   contents: write
